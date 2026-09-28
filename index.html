@@ -10,38 +10,27 @@
 </head>
 
 <body onload="fadeObjects()">
-  <style>
-    @font-face {
-      font-family: comf;
-      src: url('./Comfortaa.ttf');
-    }
-    body {
-      background-image: url('./images/BG.png');
-      background-repeat: no-repeat;
-      background-position: center;
-      background-size: cover;
-      overflow: none;
-    }
-  </style>
-    <img src = "images/StaffBG.png" id = "StaffBG">
-    <img src = "images/TrebleClef.png" id = "Clef">
 
     <img src = "images/Hexagon.png" id = "Hex1">
     <img src = "images/Hexagon.png" id = "Hex2">
     <img src = "images/Hexagon.png" id = "Hex3">
 
+    <img src = "images/StaffBG.png" id = "StaffBG">
+    <img src = "images/TrebleClef.png" id = "Clef">
+
+    
+
     <img src = "images/Hexatunes.png" id = "Hexatunes">
     <p id = "NameP">Hexatunes</p>
     <p id = "SubP">Game Developer, Music Producer, Violinist</p>
-    <p id = "SATP">(Yes, I have a perfect 1600 SAT score)</p>
 
     
 
     <div id = "ShowcaseDiv">
         <div id = "RelapseDiv">
-            <input type="image" class = "ShowcaseThumbnail" src = "images/RelapseThumbnail.png"> 
-            <br><a href = "https://store.steampowered.com/app/4146170/Relapse/" class = "ShowcaseTitle" onmouseover="showcaseText('A rhythm game where you read sheet music.', '')">Relapse</a>
-            <p class = "ShowcaseSub">A rhythm game where you read sheet music.</p>
+            <input type="image" class = "ShowcaseThumbnail" src = "images/RelapseThumbnail.jpg" onclick = "relapsePage()"> 
+            <br><a href = "./relapse.html" class = "ShowcaseTitle" onmouseover="showcaseText('A rhythm game where you read sheet music.', '')">Relapse</a>
+            <p class = "ShowcaseSub">A sheet music rhythm game with cute characters and a shady organization!</p>
         </div>
         <div id = "SomenDiv">
             <input type="image" href = "/somen.html" class = "ShowcaseThumbnail" src = "images/SomenThumbnail.png"> 

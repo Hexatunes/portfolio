@@ -1,5 +1,3 @@
-
-
 var toFade = ["NameP", "SubP", "RelapseDiv", "SomenDiv"]
 var toFadeOffset = ["Hexatunes"]
 
@@ -16,4 +14,13 @@ function fadeObjects() {
             document.getElementById(toFadeOffset[i]).classList.add("FadeUpOffset");
         }, i * 200);
     }
+}
+
+
+function relapsePage() {
+    window.location = "https://store.steampowered.com/app/4146170/Relapse/"
+}
+
+function somenPage() {
+    window.location = "https://hexatunes.github.io/yo-kai-watch-somen-spirits/"
 }

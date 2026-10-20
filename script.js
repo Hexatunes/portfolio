@@ -21,6 +21,6 @@ function relapsePage() {
     window.location = "https://store.steampowered.com/app/4146170/Relapse/"
 }
 
-function somenPage() {
-    window.location = "https://hexatunes.github.io/yo-kai-watch-somen-spirits/"
+function atastriaPage() {
+    window.location = "https://atastria.com"
 }

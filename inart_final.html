@@ -9,17 +9,19 @@
   <link rel="icon" type="image/x-icon" href="Scenes/Home/images/favicon.ico">
 </head>
 
-<body onload="">
+<body onload="load()">
 
     <audio id = "bgm" src = ""></audio>
 
     <div id = "BGWhite"></div>
 
     <div id = "DialogueBox">
-        <p id = "WelcomeMessage">Welcome to Hansen Zhang's interactive art gallery! Just click on each art frame to view a piece. Here are 10 works of art that all hold meaning to me and my game development passion. These are in order from most fun to most personal. (Background credit: Shiroze on itch.io)</p>
+        <p id = "WelcomeMessage">Welcome to Hansen Zhang's interactive art gallery! Just click on each art frame to view a piece. Here are 10 works of art that all hold meaning to me and my game development passion. These are in order from most fun to most personal. (Background: Palmer Museum of Art)</p>
+        <b id = "AudioWarn">Please make sure your sound is on! This gallery has audio!</b>
     </div>
 
-    
+    <p id = "StartLabel">Start Here!</p>
+    <p id = "BottomLabel">-> Art is ordered starting from fun stuff to more personal -></p>
 
     <input id = "WasuPortrait" onclick="loadArt(0)" type="image" class = "portrait" src = "Scenes/inart_final/images/Wasu.png">
     <input id = "FlowerPortrait" onclick="loadArt(1)" type="image" class = "portrait" src = "Scenes/inart_final/images/FlowerPortrait.png">

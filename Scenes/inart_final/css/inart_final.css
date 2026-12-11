@@ -8,8 +8,12 @@ html {
   src: url('/Comfortaa.ttf');
 }
 
-p{
+p, b{
     font-family: comf;
+}
+
+#AudioWarn {
+    font-size: 2vh;
 }
 
 a {
@@ -18,7 +22,7 @@ a {
 }
 
 body {
-  background-image: url('/Scenes/inart_final/images/Office_1920x1080.png');
+  background-image: url('/Scenes/inart_final/images/BG.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -54,6 +58,20 @@ body {
     width: 10%;
     height: auto;
     top: 25%;
+}
+
+#StartLabel {
+   position: absolute;
+    top: 15%; 
+    left: 0%;
+    font-size: 5vh;
+}
+
+#BottomLabel {
+   position: absolute;
+    top: 45%; 
+    left: 20%;
+    font-size: 4vh;
 }
 
 #WasuPortrait {

@@ -5,22 +5,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
   <title>Hexatunes</title>
-  <link href="./css/style.css" rel="stylesheet" type="text/css" />
-  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link href="Scenes/Home/css/style.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" type="image/x-icon" href="Scenes/Home/images/favicon.ico">
 </head>
 
 <body onload="fadeObjects()">
 
-    <img src = "images/Hexagon.png" id = "Hex1">
-    <img src = "images/Hexagon.png" id = "Hex2">
-    <img src = "images/Hexagon.png" id = "Hex3">
+    <img src = "Scenes/Home/images/Hexagon.png" id = "Hex1">
+    <img src = "Scenes/Home/images/Hexagon.png" id = "Hex2">
+    <img src = "Scenes/Home/images/Hexagon.png" id = "Hex3">
 
-    <img src = "images/StaffBG.png" id = "StaffBG">
-    <img src = "images/TrebleClef.png" id = "Clef">
+    <img src = "Scenes/Home/images/StaffBG.png" id = "StaffBG">
+    <img src = "Scenes/Home/images/TrebleClef.png" id = "Clef">
 
     
 
-    <img src = "images/Hexatunes.png" id = "Hexatunes">
+    <img src = "Scenes/Home/images/Hexatunes.png" id = "Hexatunes">
     <p id = "NameP">Hexatunes</p>
     <p id = "SubP">Game Developer, Music Producer, Violinist</p>
 
@@ -28,19 +28,19 @@
 
     <div id = "ShowcaseDiv">
         <div id = "RelapseDiv">
-            <input type="image" class = "ShowcaseThumbnail" src = "images/RelapseThumbnail.jpg" onclick = "relapsePage()"> 
-            <br><a href = "./relapse.html" class = "ShowcaseTitle" onmouseover="showcaseText('A rhythm game where you read sheet music.', '')">Relapse</a>
+            <input type="image" class = "ShowcaseThumbnail" src = "Scenes/Home/images/RelapseThumbnail.jpg" onclick = "relapsePage()"> 
+            <br><a class = "ShowcaseTitle" onmouseover="showcaseText('A rhythm game where you read sheet music.', '')">Relapse</a>
             <p class = "ShowcaseSub">A sheet music rhythm game with cute characters and a shady organization!</p>
         </div>
         <div id = "SomenDiv">
-            <input type="image" href = "/atastria.com" class = "ShowcaseThumbnail" src = "images/AtastriaThumbnail.png" onclick = "atastriaPage()"> 
+            <input type="image" class = "ShowcaseThumbnail" src = "Scenes/Home/images/AtastriaThumbnail.png" onclick = "atastriaPage()"> 
             <br><a href = "https://atastria.com" class = "ShowcaseTitle">Atastria</a>
             <p class = "ShowcaseSub">An RPG combined with flashcards to help students study!</p>
         </div>
     </div>
 
   
-  <script src="./script.js" ></script>
+  <script src="Scenes/Home/JS/script.js" ></script>
 </body>
 
 </html>

@@ -1,0 +1,130 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+@font-face {
+  font-family: blitz_bold;
+  src: url('/Scenes/BB_Play/BlitzBold.otf');
+}
+@font-face {
+  font-family: blitz_main;
+  src: url('/Scenes/BB_Play/BlitzMain.otf');
+}
+
+p{
+    font-family: blitz_main;
+    transform: translate(-50%, -50%);
+    color: aliceblue;
+}
+
+button{
+    font-family: blitz_main;
+    transform: translate(-50%, -50%);
+    background-color: rgba(26, 29, 45, 0.767);
+    color: aliceblue;
+    border-radius: 25px;
+    position: absolute;
+}
+
+#bg {
+    position: absolute;
+    width: 130%;
+    height: 130%;
+    top: -25%;
+    left: -10%;
+}
+
+body {
+  background-image: url('/Scenes/BB_Host/images/bg.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+#CreateLobby{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+
+#CreateLobbyButton {
+    font-size: 5vh;
+    top: 50%;
+    left: 50%;
+}
+
+#WaitingLobby {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+#PlayerList {
+    background-color: rgba(26, 29, 45, 0.767);
+    position: absolute;
+    width: 50%;
+    height: 99%;
+    top: 0.5%;
+    left: 50%;
+    border-radius: 5%;
+    text-align: center;
+}
+
+#LobbyCode {
+    position: absolute;
+    font-size: 15vh;
+    top: 30%;
+    left: 25%;
+    -webkit-text-stroke: 5px black;
+    
+}
+
+.WaitingPlayerName{
+    font-size: 5vh;
+    transform: translate(0%, 0%);
+    margin: 0;
+}
+
+#LobbyText{
+    position: absolute;
+    font-size: 10vh;
+    top: 20%;
+    left: 25%;
+    -webkit-text-stroke: 5px black;
+}
+
+#StartGameButton {
+    top: 75%;
+    left: 25%;
+    font-size: 3vh;
+    width: 25%;
+}
+
+
+.shake {
+  --shake-amt: 1;
+  animation:
+    cam-shake-x 7s cubic-bezier(.37,0,.63,1) infinite,
+    cam-shake-y 7s cubic-bezier(.37,0,.63,1) infinite;
+  animation-composition: add, add;
+  will-change: translate;
+}
+
+@keyframes cam-shake-x {
+  0%   { translate: calc(var(--shake-amt) * -0.15vmin) 0vmin; }
+  30%  { translate: calc(var(--shake-amt) *  0.10vmin) 0vmin; }
+  55%  { translate: calc(var(--shake-amt) *  0.18vmin) 0vmin; }
+  80%  { translate: calc(var(--shake-amt) * -0.08vmin) 0vmin; }
+  100% { translate: calc(var(--shake-amt) * -0.15vmin) 0vmin; }
+}
+
+@keyframes cam-shake-y {
+  0%   { translate: 0vmin calc(var(--shake-amt) *  0.12vmin); }
+  25%  { translate: 0vmin calc(var(--shake-amt) * -0.16vmin); }
+  60%  { translate: 0vmin calc(var(--shake-amt) *  0.05vmin); }
+  85%  { translate: 0vmin calc(var(--shake-amt) * -0.10vmin); }
+  100% { translate: 0vmin calc(var(--shake-amt) *  0.12vmin); }
+}

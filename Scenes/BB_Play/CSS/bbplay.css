@@ -1,0 +1,116 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+#tag {
+    position: absolute;
+    font-size: 2vh;
+    top: 95%;
+    left: 92%;
+}
+
+@font-face {
+  font-family: blitz_bold;
+  src: url('/Scenes/BB_Play/BlitzBold.otf');
+}
+@font-face {
+  font-family: blitz_main;
+  src: url('/Scenes/BB_Play/BlitzMain.otf');
+}
+
+
+#bg {
+    position: absolute;
+    width: 130%;
+    height: 130%;
+    top: -25%;
+    left: -10%;
+}
+
+p{
+    font-family: blitz_main;
+    transform: translate(-50%, -50%);
+    color: aliceblue;
+}
+
+button{
+    font-family: blitz_main;
+    transform: translate(-50%, -50%);
+    background-color: rgba(26, 29, 45, 0.767);
+    color: aliceblue;
+    border-radius: 25px;
+    position: absolute;
+}
+
+input {
+    font-family: blitz_main;
+    background-color: rgba(26, 29, 45, 0.767);
+    border-radius: 25px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    color: aliceblue;
+}
+
+body {
+  background-image: url('/Scenes/BB_Play/images/bg.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+#UsernameInput {
+    top: 38%;
+    left: 50%;
+    width: 25%;
+    height: auto;
+    font-size: 5vh;
+}
+
+#CodeInput {
+    top: 50%;
+    left: 50%;
+    width: 25%;
+    height: auto;
+    font-size: 5vh;
+}
+
+#SubmitButton {
+    top: 60%;
+    left: 50%;
+    font-size: 3vh;
+    width: 25%;
+}
+
+#WaitingLabel {
+    top: 45%;
+    left: 50%;
+    position: absolute;
+    font-size: 5vh;
+}
+
+.shake {
+  --shake-amt: 1;
+  animation:
+    cam-shake-x 7s cubic-bezier(.37,0,.63,1) infinite,
+    cam-shake-y 7s cubic-bezier(.37,0,.63,1) infinite;
+  animation-composition: add, add;
+  will-change: translate;
+}
+
+@keyframes cam-shake-x {
+  0%   { translate: calc(var(--shake-amt) * -0.15vmin) 0vmin; }
+  30%  { translate: calc(var(--shake-amt) *  0.10vmin) 0vmin; }
+  55%  { translate: calc(var(--shake-amt) *  0.18vmin) 0vmin; }
+  80%  { translate: calc(var(--shake-amt) * -0.08vmin) 0vmin; }
+  100% { translate: calc(var(--shake-amt) * -0.15vmin) 0vmin; }
+}
+
+@keyframes cam-shake-y {
+  0%   { translate: 0vmin calc(var(--shake-amt) *  0.12vmin); }
+  25%  { translate: 0vmin calc(var(--shake-amt) * -0.16vmin); }
+  60%  { translate: 0vmin calc(var(--shake-amt) *  0.05vmin); }
+  85%  { translate: 0vmin calc(var(--shake-amt) * -0.10vmin); }
+  100% { translate: 0vmin calc(var(--shake-amt) *  0.12vmin); }
+}

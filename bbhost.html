@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Hexatunes - Hosting</title>
+  <link href="Scenes/BB_Host/CSS/bbhost.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" type="image/x-icon" href="Scenes/Home/images/favicon.ico">
+</head>
+
+<body>
+
+  <img id = "bg" src = "Scenes/BB_Host/Images/bg.png" class = "shake" style="--shake-amt: 2">
+
+  <div id = "CreateLobby" class = "shake" style="--shake-amt: 3">
+    <button id = "CreateLobbyButton" onclick = "createLobby()">Create Lobby</button>
+  </div>
+
+  <div id = "WaitingLobby" style="display: none;" class = "shake" style="--shake-amt: 3">
+    <div id = "PlayerList">
+
+    </div>
+
+    <p id = "LobbyText">Lobby Code:</p>
+    <p id = "LobbyCode"></p>
+
+    <button id = "StartGameButton">Start!</button>
+  </div>
+    
+
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script src="Scenes/BB_Host/JS/bbhost.js" ></script>
+</body>
+
+</html>

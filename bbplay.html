@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Hexatunes - Booyah Boards</title>
+  <link href="Scenes/BB_Play/CSS/bbplay.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" type="image/x-icon" href="Scenes/Home/images/favicon.ico">
+</head>
+
+<body>
+
+    <img id = "bg" src = "Scenes/BB_Play/Images/bg.png" class = "shake" style="--shake-amt: 2">
+
+    <div id = "EnterCode">
+        <input type="text" id = "UsernameInput" placeholder="Username" autocomplete="off" >
+        <input type="text" id = "CodeInput" placeholder="Lobby Code" autocomplete="off">
+        <button id = "SubmitButton" onclick="joinLobby()">Enter!</button>
+    </div>
+
+    <div id = "WaitingForStart" style="display: none;">
+        <p id = "WaitingLabel">You're in! Waiting for host to start...</p>
+    </div>
+
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script src="Scenes/BB_Play/JS/bbplay.js" ></script>
+
+  <p id = "tag">Made by Hexatunes</p>
+</body>
+
+</html>

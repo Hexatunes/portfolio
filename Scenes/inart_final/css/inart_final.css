@@ -65,6 +65,11 @@ body {
     top: 15%; 
     left: 0%;
     font-size: 5vh;
+    text-shadow:
+    -1px -1px 0 #fff,  
+     1px -1px 0 #fff,
+    -1px  1px 0 #fff,
+     1px  1px 0 #fff;
 }
 
 #BottomLabel {
@@ -72,6 +77,11 @@ body {
     top: 45%; 
     left: 20%;
     font-size: 4vh;
+    text-shadow:
+    -1px -1px 0 #fff,  
+     1px -1px 0 #fff,
+    -1px  1px 0 #fff,
+     1px  1px 0 #fff;
 }
 
 #WasuPortrait {
@@ -86,11 +96,11 @@ body {
     left: 20%
 }
 
-#BiliPortrait {
+#HopePortrait {
     left: 30%
 }
 
-#HopePortrait {
+#BiliPortrait {
     left: 40%
 }
 
@@ -98,13 +108,15 @@ body {
     left: 50%
 }
 
-#UndertalePortrait {
+#GenshinPortrait {
     left: 60%
 }
 
-#GenshinPortrait {
+#UndertalePortrait {
     left: 70%
 }
+
+
 
 #NurturePortrait {
     left: 80%
@@ -142,8 +154,10 @@ body {
     position: absolute;
     width: 50%;
     height: 100%;
-    top: 15%;
+    top: 10%;
     left: 50%;
+    font-size: 3vh;
+    overflow-y: scroll;
 }
 
 #TextBG {
